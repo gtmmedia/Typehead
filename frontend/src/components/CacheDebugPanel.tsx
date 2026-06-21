@@ -19,7 +19,7 @@ export function CacheDebugPanel({ prefix }: CacheDebugPanelProps) {
   const isHit = data.status === "HIT";
 
   return (
-    <div className="rounded-xl border border-border/40 bg-card/50 backdrop-blur-sm px-4 py-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted-foreground">
+    <div className="rounded-2xl glass-panel px-4 py-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted-foreground">
       <div className="flex items-center gap-1.5 font-medium text-foreground">
         <Database className="h-3.5 w-3.5 text-primary" />
         Cache Debug

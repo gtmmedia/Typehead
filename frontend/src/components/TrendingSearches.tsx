@@ -14,8 +14,8 @@ export function TrendingSearches() {
   if (isLoading) {
     return (
       <div className="space-y-3">
-        <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-          <TrendingUp className="h-4 w-4" />
+        <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
+          <TrendingUp className="h-4 w-4 text-primary" />
           Trending Searches
         </div>
         <div className="flex flex-wrap gap-2">
@@ -33,8 +33,8 @@ export function TrendingSearches() {
 
   return (
     <div className="space-y-3">
-      <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
-        <TrendingUp className="h-4 w-4" />
+      <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
+        <TrendingUp className="h-4 w-4 text-primary" />
         Trending Searches
       </div>
       <div className="flex flex-wrap gap-2">
@@ -42,7 +42,7 @@ export function TrendingSearches() {
           <Badge
             key={item.query}
             variant={index < 3 ? "default" : "secondary"}
-            className="cursor-default gap-1.5 py-1 px-3 text-xs font-normal transition-all hover:scale-105"
+            className="cursor-default gap-1.5 py-1.5 px-3.5 text-xs font-normal transition-all hover:scale-105 hover:shadow-md hover:shadow-primary/10 border border-transparent hover:border-primary/20"
           >
             {index < 3 && <Flame className="h-3 w-3" />}
             {item.query}

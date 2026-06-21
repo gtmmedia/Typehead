@@ -125,7 +125,7 @@ export function SearchBar({ onSearchResult, onPrefixChange }: SearchBarProps) {
             setTimeout(() => setIsOpen(false), 200);
           }}
           placeholder="Search anything..."
-          className="pl-10 pr-10 h-12 text-base rounded-xl border-border/50 bg-background/80 backdrop-blur-sm focus-visible:ring-primary/30"
+          className="pl-10 pr-10 h-14 text-base rounded-2xl border-primary/20 bg-card/80 backdrop-blur-md search-glow focus-visible:ring-primary/40 focus-visible:border-primary/40"
         />
         {isFetching && (
           <Loader2 className="absolute right-3 top-1/2 -translate-y-1/2 h-4 w-4 animate-spin text-muted-foreground" />
@@ -140,7 +140,7 @@ export function SearchBar({ onSearchResult, onPrefixChange }: SearchBarProps) {
       )}
 
       {isOpen && suggestions.length > 0 && (
-        <div className="absolute z-50 w-full mt-1 rounded-xl border border-border/50 bg-popover/95 backdrop-blur-md shadow-xl overflow-hidden">
+        <div className="absolute z-50 w-full mt-2 rounded-2xl border border-primary/15 bg-popover/95 backdrop-blur-xl shadow-2xl shadow-primary/10 overflow-hidden">
           <ul ref={listRef} className="py-1 max-h-80 overflow-y-auto">
             {suggestions.map((suggestion, index) => (
               <li
@@ -149,15 +149,15 @@ export function SearchBar({ onSearchResult, onPrefixChange }: SearchBarProps) {
                 onMouseEnter={() => setSelectedIndex(index)}
                 className={`flex items-center justify-between px-4 py-2.5 cursor-pointer transition-colors ${
                   index === selectedIndex
-                    ? "bg-accent text-accent-foreground"
-                    : "hover:bg-accent/50"
+                    ? "bg-primary/15 text-foreground"
+                    : "hover:bg-primary/8"
                 }`}
               >
                 <div className="flex items-center gap-3">
                   <Search className="h-3.5 w-3.5 text-muted-foreground shrink-0" />
                   <span className="text-sm">{suggestion.query}</span>
                 </div>
-                <span className="text-xs text-muted-foreground tabular-nums">
+                <span className="text-xs font-medium text-primary/70 tabular-nums">
                   {suggestion.score.toLocaleString()}
                 </span>
               </li>

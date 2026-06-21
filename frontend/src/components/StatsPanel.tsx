@@ -86,13 +86,13 @@ export function StatsPanel() {
       {stats.map((stat) => (
         <Card
           key={stat.label}
-          className="border-border/50 bg-card/60 backdrop-blur-sm"
+          className="glass-panel hover:border-primary/25 transition-colors"
         >
           <CardHeader className="flex flex-row items-center justify-between pb-1 pt-4 px-4">
             <CardTitle className="text-xs font-medium text-muted-foreground">
               {stat.label}
             </CardTitle>
-            <stat.icon className="h-3.5 w-3.5 text-muted-foreground" />
+            <stat.icon className="h-3.5 w-3.5 text-primary/70" />
           </CardHeader>
           <CardContent className="px-4 pb-4">
             <div className="text-xl font-semibold tabular-nums">
